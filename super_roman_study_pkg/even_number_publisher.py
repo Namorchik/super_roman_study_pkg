@@ -10,8 +10,8 @@ class EvenNumberPublisher(Node):
         # 1. Объявляем параметры (с значениями по умолчанию)
         self.declare_parameter('publish_frequency', 10.0)
         self.declare_parameter('overflow_threshold', 100)
-        self.declare_parameter('main_topic', '/even_numbers')
-        self.declare_parameter('overflow_topic', '/overflow')
+        self.declare_parameter('main_topic', 'even_numbers')
+        self.declare_parameter('overflow_topic', 'overflow')
         
         # 2. Читаем их
         self.freq = self.get_parameter('publish_frequency').value
