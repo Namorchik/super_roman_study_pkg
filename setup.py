@@ -27,7 +27,9 @@ setup(
              'first_node = super_roman_study_pkg.first_node:main',
               'time_printer = super_roman_study_pkg.time_printer:main',
                'talker = super_roman_study_pkg.talker:main',
-                'listener = super_roman_study_pkg.listener:main'
+                'listener = super_roman_study_pkg.listener:main',
+                 'even_number_publisher = super_roman_study_pkg.even_number_publisher:main',
+                  'overflow_listener = super_roman_study_pkg.overflow_listener:main',
         ],
     },
 )
