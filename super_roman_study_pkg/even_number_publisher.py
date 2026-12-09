@@ -5,27 +5,41 @@ from std_msgs.msg import Int32
 
 class EvenNumberPublisher(Node):
 
-    def __init__(self):
+     def __init__(self):
         super().__init__('even_pub')
+        
+        # 1. Объявляем параметры
+        self.declare_parameter('publish_frequency', 10.0)
+        self.declare_parameter('overflow_threshold', 100)
+        self.declare_parameter('main_topic', 'even_numbers')
+        self.declare_parameter('overflow_topic', 'overflow')
+        
+        # 2. Читаем их
+        freq = self.get_parameter('publish_frequency').value
+        threshold = self.get_parameter('overflow_threshold').value
+        main_topic = self.get_parameter('main_topic').value
+        overflow_topic = self.get_parameter('overflow_topic').value
 
-        self.publisher = self.create_publisher(Int32, '/even_numbers', 10)
+        # 3. Создаем публикаторы 
+        self.publisher = self.create_publisher(Int32, main_topic, 10)
+        self.overflow_publisher = self.create_publisher(Int32, overflow_topic, 10)
 
-        self.overflow_publisher = self.create_publisher(Int32, '/overflow', 10)
-
-        timer_period = 0.1 
+        # 4. Таймер и счетчик
+        timer_period = 1.0 / freq  
         self.timer = self.create_timer(timer_period, self.timer_callback)
-
         self.current_number = 0
+        self.threshold = threshold 
+        
         self.get_logger().info("Узел even_pub запущен!")
 
-    def timer_callback(self):
+     def timer_callback(self):
         # Сначала создаем и отправляем обычное сообщение
         msg = Int32()
         msg.data = self.current_number
         self.publisher.publish(msg)
         self.get_logger().info(f'Отправлено: {str(msg.data)}')
 
-        if self.current_number >= 100:
+        if self.current_number >= self.threshold:
 
             overflow_msg = Int32()
             overflow_msg.data = self.current_number
