@@ -1,0 +1,45 @@
+[0.433s] Invoking command in '/home/namor/ros2_ws/src/super_roman_study_pkg': PYTHONPATH=/home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/super_roman_study_pkg build --build-base /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build install --record /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/install.log --install-scripts $base/lib/super_roman_study_pkg --single-version-externally-managed install_data
+[0.580s] running egg_info
+[0.580s] creating build/super_roman_study_pkg/super_roman_study_pkg.egg-info
+[0.589s] writing build/super_roman_study_pkg/super_roman_study_pkg.egg-info/PKG-INFO
+[0.589s] writing dependency_links to build/super_roman_study_pkg/super_roman_study_pkg.egg-info/dependency_links.txt
+[0.589s] writing entry points to build/super_roman_study_pkg/super_roman_study_pkg.egg-info/entry_points.txt
+[0.589s] writing requirements to build/super_roman_study_pkg/super_roman_study_pkg.egg-info/requires.txt
+[0.590s] writing top-level names to build/super_roman_study_pkg/super_roman_study_pkg.egg-info/top_level.txt
+[0.590s] writing manifest file 'build/super_roman_study_pkg/super_roman_study_pkg.egg-info/SOURCES.txt'
+[0.608s] reading manifest file 'build/super_roman_study_pkg/super_roman_study_pkg.egg-info/SOURCES.txt'
+[0.609s] writing manifest file 'build/super_roman_study_pkg/super_roman_study_pkg.egg-info/SOURCES.txt'
+[0.609s] running build
+[0.609s] running build_py
+[0.609s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build
+[0.610s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib
+[0.610s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg
+[0.610s] copying super_roman_study_pkg/time_printer.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg
+[0.610s] copying super_roman_study_pkg/first_node.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg
+[0.610s] copying super_roman_study_pkg/__init__.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg
+[0.610s] copying super_roman_study_pkg/talker.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg
+[0.610s] running install
+[0.614s] running install_lib
+[0.623s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg
+[0.623s] copying /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg/time_printer.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg
+[0.623s] copying /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg/first_node.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg
+[0.624s] copying /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg/__init__.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg
+[0.624s] copying /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build/lib/super_roman_study_pkg/talker.py -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg
+[0.624s] byte-compiling /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg/time_printer.py to time_printer.cpython-312.pyc
+[0.624s] byte-compiling /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg/first_node.py to first_node.cpython-312.pyc
+[0.624s] byte-compiling /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg/__init__.py to __init__.cpython-312.pyc
+[0.625s] byte-compiling /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg/talker.py to talker.cpython-312.pyc
+[0.625s] running install_data
+[0.625s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/share/ament_index
+[0.625s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/share/ament_index/resource_index
+[0.626s] creating /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/share/ament_index/resource_index/packages
+[0.626s] copying resource/super_roman_study_pkg -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/share/ament_index/resource_index/packages
+[0.626s] copying package.xml -> /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/share/super_roman_study_pkg
+[0.626s] running install_egg_info
+[0.636s] Copying build/super_roman_study_pkg/super_roman_study_pkg.egg-info to /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages/super_roman_study_pkg-0.0.0-py3.12.egg-info
+[0.637s] running install_scripts
+[0.706s] Installing first_node script to /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/super_roman_study_pkg
+[0.707s] Installing talker script to /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/super_roman_study_pkg
+[0.707s] Installing time_printer script to /home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/super_roman_study_pkg
+[0.707s] writing list of installed files to '/home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/install.log'
+[0.723s] Invoked command in '/home/namor/ros2_ws/src/super_roman_study_pkg' returned '0': PYTHONPATH=/home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/namor/ros2_ws/src/super_roman_study_pkg/install/super_roman_study_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/super_roman_study_pkg build --build-base /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/build install --record /home/namor/ros2_ws/src/super_roman_study_pkg/build/super_roman_study_pkg/install.log --install-scripts $base/lib/super_roman_study_pkg --single-version-externally-managed install_data

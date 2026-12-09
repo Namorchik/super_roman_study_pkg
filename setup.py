@@ -24,8 +24,10 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'first_node = super_roman_study_pkg.first_node:main',
-             'time_printer = super_roman_study_pkg.time_printer:main',
+             'first_node = super_roman_study_pkg.first_node:main',
+              'time_printer = super_roman_study_pkg.time_printer:main',
+               'talker = super_roman_study_pkg.talker:main',
+                'listener = super_roman_study_pkg.listener:main'
         ],
     },
 )
